@@ -213,6 +213,10 @@
         "inverse": {
           "value": "{color.gray.120}",
           "type": "color"
+        },
+        "disabled": {
+          "value": "{color.gray.70}",
+          "type": "color"
         }
       },
       "border": {
