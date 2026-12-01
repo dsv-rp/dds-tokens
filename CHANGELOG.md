@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0
+
+### Minor Changes
+
+- [#82](https://github.com/dsv-rp/dds-tokens/pull/82) [`82463a1`](https://github.com/dsv-rp/dds-tokens/commit/82463a1625a5da872963a3179444fc203e625ec5) Thanks [@github-actions](https://github.com/apps/github-actions)! - 2 token(s) added.
+
 ## 2.0.0
 
 ### Major Changes
